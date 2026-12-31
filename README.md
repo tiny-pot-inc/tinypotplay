@@ -4,6 +4,8 @@ Canal oficial de downloads da Tiny Pot.
 
 O **Hangar by Tiny Pot** reúne jogos e utilitários no Windows. Entre com a conta HangarID do seu convite e escolha o que instalar na Biblioteca.
 
+**Dropbound agora é DROP.** Se você já joga pelo Hangar, use **Buscar atualizações** e atualize o Hangar para 0.6.2 ou superior antes de atualizar o jogo. A Biblioteca reconhece a instalação anterior e mantém suas horas de jogo e seus replays.
+
 <!-- downloads -->
 
 | Produto | Versão | Plataforma | Download |
