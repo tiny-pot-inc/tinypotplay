@@ -12,6 +12,12 @@
       "file": "Pincha-0.4.0-win-x64.msi",
       "size": 30658560,
       "sha256": "33c5f82ee80b78c30e265bad38b595cc67accd4b6dbefffb0a24cee341a2e721"
+    },
+    "hangar": {
+      "version": "0.6.1",
+      "file": "Hangar99-Setup-0.6.1.exe",
+      "size": 13392384,
+      "sha256": "e57f7676fd0c11ebcc79232b1dd8e91bf8dbe49460d1cd792be51a72686b175e"
     }
   }
 }
