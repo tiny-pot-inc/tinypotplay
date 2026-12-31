@@ -6,6 +6,12 @@
       "file": "Dropbound-0.20.1-win-x64.msi",
       "size": 61554509,
       "sha256": "7359874d2b6a77d2e6b60372fc5447f153b22c5f625a7b65bb9cd9a155c026c7"
+    },
+    "pincha": {
+      "version": "0.4.0",
+      "file": "Pincha-0.4.0-win-x64.msi",
+      "size": 30658560,
+      "sha256": "33c5f82ee80b78c30e265bad38b595cc67accd4b6dbefffb0a24cee341a2e721"
     }
   }
 }
