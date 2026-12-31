@@ -1,24 +1,16 @@
 {
-  "version": "0.6.1",
+  "version": "0.6.2",
   "date": "2026-12-31",
-  "title": "Hangar by Tiny Pot e Turno na biblioteca",
+  "title": "Dropbound agora é DROP",
   "items": [
     {
-      "kind": "novo",
-      "text": "Instale e atualize Dropbound e Pincha pela Biblioteca. O menu Legado reúne as funções anteriores."
-    },
-    {
       "kind": "melhoria",
-      "text": "Buscar atualizações também verifica o próprio Hangar. Os instaladores e as informações de versão vêm da Tiny Pot."
-    },
-    {
-      "kind": "novo",
-      "text": "Abra o Turno em Utilitários ou volte à janela que já está em uso. A busca agora inclui os utilitários, sem contar seu uso como tempo de jogo."
+      "text": "Procure por DROP by Tiny Pot na Biblioteca. O Hangar reconhece a instalação anterior e mantém suas horas de jogo e seus replays."
     }
   ],
   "setup": {
-    "url": "https://github.com/tiny-pot-inc/tinypotplay/releases/download/hangar-v0.6.1/Hangar99-Setup-0.6.1.exe",
-    "sha256": "e57f7676fd0c11ebcc79232b1dd8e91bf8dbe49460d1cd792be51a72686b175e",
-    "size": 13392384
+    "url": "https://github.com/tiny-pot-inc/tinypotplay/releases/download/hangar-v0.6.2/Hangar99-Setup-0.6.2.exe",
+    "sha256": "23dfd0c919f0a67bb9ac693f54c7ccda90f97c119b06a6677210141113cf47d5",
+    "size": 13393408
   }
 }
