@@ -1,19 +1,19 @@
 {
-  "tag_name": "v0.20.2",
+  "tag_name": "v0.20.5",
   "draft": false,
   "prerelease": false,
   "assets": [
     {
-      "name": "Dropbound-0.20.2-win-x64.msi",
-      "browser_download_url": "https://github.com/tiny-pot-inc/tinypotplay/releases/download/dropbound-v0.20.2/Dropbound-0.20.2-win-x64.msi",
-      "size": 61550418,
-      "digest": "sha256:10aa9555641d86bb5eeb9c463719e2aca8da769b449ed25493762f3b33f6ce1e"
+      "name": "Dropbound-0.20.5-win-x64.msi",
+      "browser_download_url": "https://github.com/tiny-pot-inc/tinypotplay/releases/download/dropbound-v0.20.5/Dropbound-0.20.5-win-x64.msi",
+      "size": 61542226,
+      "digest": "sha256:2662ddb1d67136eb9b14ad0ef32d3485fd6bcc29b5f9c5e685525c2cf745ea21"
     },
     {
-      "name": "Dropbound-0.20.2-win-x64.msi.sha256",
-      "browser_download_url": "https://github.com/tiny-pot-inc/tinypotplay/releases/download/dropbound-v0.20.2/Dropbound-0.20.2-win-x64.msi.sha256",
+      "name": "Dropbound-0.20.5-win-x64.msi.sha256",
+      "browser_download_url": "https://github.com/tiny-pot-inc/tinypotplay/releases/download/dropbound-v0.20.5/Dropbound-0.20.5-win-x64.msi.sha256",
       "size": 95,
-      "digest": "sha256:0aeca787eb9fb1f5aae6feee041bffb0030229d1a20dbdb4778fc08d6a80dcff"
+      "digest": "sha256:d8b9e00548e454691724f2d64f48164dd7090df7edc640f21455d276c9fe3ab9"
     }
   ]
 }
