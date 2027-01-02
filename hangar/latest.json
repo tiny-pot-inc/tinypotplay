@@ -1,16 +1,16 @@
 {
-  "version": "0.6.2",
-  "date": "2026-12-31",
-  "title": "Dropbound agora é DROP",
+  "version": "0.6.3",
+  "date": "2027-01-01",
+  "title": "HEATMAP chegou à Biblioteca",
   "items": [
     {
-      "kind": "melhoria",
-      "text": "Procure por DROP by Tiny Pot na Biblioteca. O Hangar reconhece a instalação anterior e mantém suas horas de jogo e seus replays."
+      "kind": "novo",
+      "text": "Instale HEATMAP by Tiny Pot e dispute duas corridas em Joinville. Escolha o pôr do sol no Glória ou a chuva no Centro. A Biblioteca também mostra atualizações e seu tempo de jogo."
     }
   ],
   "setup": {
-    "url": "https://github.com/tiny-pot-inc/tinypotplay/releases/download/hangar-v0.6.2/Hangar99-Setup-0.6.2.exe",
-    "sha256": "23dfd0c919f0a67bb9ac693f54c7ccda90f97c119b06a6677210141113cf47d5",
-    "size": 13393408
+    "url": "https://github.com/tiny-pot-inc/tinypotplay/releases/download/hangar-v0.6.3/Hangar99-Setup-0.6.3.exe",
+    "sha256": "8fd26d6b274a55d8d3b1d5e28ad023cf97b535abc40b2dd509cb844cb731098c",
+    "size": 13828608
   }
 }

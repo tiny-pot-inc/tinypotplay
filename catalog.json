@@ -14,10 +14,10 @@
       "sha256": "33c5f82ee80b78c30e265bad38b595cc67accd4b6dbefffb0a24cee341a2e721"
     },
     "hangar": {
-      "version": "0.6.2",
-      "file": "Hangar99-Setup-0.6.2.exe",
-      "size": 13393408,
-      "sha256": "23dfd0c919f0a67bb9ac693f54c7ccda90f97c119b06a6677210141113cf47d5"
+      "version": "0.6.3",
+      "file": "Hangar99-Setup-0.6.3.exe",
+      "size": 13828608,
+      "sha256": "8fd26d6b274a55d8d3b1d5e28ad023cf97b535abc40b2dd509cb844cb731098c"
     },
     "heatmap": {
       "version": "0.7.0",
