@@ -18,6 +18,12 @@
       "file": "Hangar99-Setup-0.6.2.exe",
       "size": 13393408,
       "sha256": "23dfd0c919f0a67bb9ac693f54c7ccda90f97c119b06a6677210141113cf47d5"
+    },
+    "heatmap": {
+      "version": "0.7.0",
+      "file": "Heatmap-0.7.0-win-x64.msi",
+      "size": 921600,
+      "sha256": "16b918eda29d5e82d3769f4651ad279b8d5096aedf11c62adaf0e57263f90575"
     }
   }
 }

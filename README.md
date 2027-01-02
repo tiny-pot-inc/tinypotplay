@@ -12,6 +12,7 @@ O **Hangar by Tiny Pot** reúne jogos e utilitários no Windows. Entre com a con
 | --- | --- | --- | --- |
 | **Hangar by Tiny Pot** | [0.6.2](https://github.com/tiny-pot-inc/tinypotplay/releases/tag/hangar-v0.6.2) | Windows x64 | [EXE · 12,8 MB](https://github.com/tiny-pot-inc/tinypotplay/releases/download/hangar-v0.6.2/Hangar99-Setup-0.6.2.exe) |
 | **DROP by Tiny Pot** | [0.22.2](https://github.com/tiny-pot-inc/tinypotplay/releases/tag/dropbound-v0.22.2) | Windows x64 | [MSI · 74,5 MB](https://github.com/tiny-pot-inc/tinypotplay/releases/download/dropbound-v0.22.2/Dropbound-0.22.2-win-x64.msi) |
+| **HEATMAP by Tiny Pot** | [0.7.0](https://github.com/tiny-pot-inc/tinypotplay/releases/tag/heatmap-v0.7.0) | Windows x64 | [MSI · 0,9 MB](https://github.com/tiny-pot-inc/tinypotplay/releases/download/heatmap-v0.7.0/Heatmap-0.7.0-win-x64.msi) |
 | **Pincha** | [0.4.0](https://github.com/tiny-pot-inc/tinypotplay/releases/tag/pincha-v0.4.0) | Windows x64 | [MSI · 29,2 MB](https://github.com/tiny-pot-inc/tinypotplay/releases/download/pincha-v0.4.0/Pincha-0.4.0-win-x64.msi) |
 
 <!-- /downloads -->
