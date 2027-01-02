@@ -1,16 +1,16 @@
 {
-  "version": "0.6.3",
-  "date": "2027-01-01",
-  "title": "HEATMAP chegou à Biblioteca",
+  "version": "0.6.4",
+  "date": "2027-01-02",
+  "title": "Korabots na Biblioteca",
   "items": [
     {
       "kind": "novo",
-      "text": "Instale HEATMAP by Tiny Pot e dispute duas corridas em Joinville. Escolha o pôr do sol no Glória ou a chuva no Centro. A Biblioteca também mostra atualizações e seu tempo de jogo."
+      "text": "Acompanhe Nina e Bolt da Vila Engrenagem até o primeiro ginásio em Maré Alta. A Biblioteca reconhece a instalação de Korabots, registra seu tempo de jogo e avisa quando há uma versão nova."
     }
   ],
   "setup": {
-    "url": "https://github.com/tiny-pot-inc/tinypotplay/releases/download/hangar-v0.6.3/Hangar99-Setup-0.6.3.exe",
-    "sha256": "8fd26d6b274a55d8d3b1d5e28ad023cf97b535abc40b2dd509cb844cb731098c",
-    "size": 13828608
+    "url": "https://github.com/tiny-pot-inc/tinypotplay/releases/download/hangar-v0.6.4/Hangar99-Setup-0.6.4.exe",
+    "sha256": "fbb3c2db5245a1753fe1e8c5ac9625867c2f7522caad6bfdb76f307fea12602f",
+    "size": 18280448
   }
 }
