@@ -26,10 +26,10 @@
       "sha256": "16b918eda29d5e82d3769f4651ad279b8d5096aedf11c62adaf0e57263f90575"
     },
     "korabot": {
-      "version": "0.1.1",
-      "file": "Korabots-0.1.1-win-x64.msi",
-      "size": 131621828,
-      "sha256": "29f1b7a60b0768b1eb28d78502f68d4341d8d7a7abafed5f191d9ec9d2228207"
+      "version": "0.1.2",
+      "file": "Korabots-0.1.2-win-x64.msi",
+      "size": 139031492,
+      "sha256": "fc717ec79730ef419c57895a7e5d359f4bdf0dcc5bc1313d0007a432084f299a"
     }
   }
 }
