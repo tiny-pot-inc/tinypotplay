@@ -2,10 +2,10 @@
   "schema": 1,
   "apps": {
     "dropbound": {
-      "version": "0.23.0",
-      "file": "Dropbound-0.23.0-win-x64.msi",
+      "version": "0.24.0",
+      "file": "Dropbound-0.24.0-win-x64.msi",
       "size": 78151515,
-      "sha256": "d17615944708561d5b2728665d635b3bc27b9909d9a4c21e1ff31ff26d45dc61"
+      "sha256": "c2d005d5dbec1572f38225b37b38e30db9c1221856bd423b41f52ff4b2bf24d1"
     },
     "pincha": {
       "version": "0.4.0",
